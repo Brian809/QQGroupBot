@@ -1,0 +1,10 @@
+nonebot2[fastapi]
+nonebot-adapter-onebot
+requests
+aiohttp
+pydantic
+python-dotenv
+openai
+SQLAlchemy
+ics
+nonebot-plugin-apscheduler
